@@ -1,6 +1,7 @@
 name: Create Documentation Pages
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - prod
